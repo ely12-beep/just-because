@@ -1,0 +1,6 @@
+{
+  "name": "Sealed & Unfolded — Just Because Letter",
+  "description": "A tactile wax-sealed linen letter that opens into scroll-driven unfolding pages with a built-in letter studio and shareable link.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
